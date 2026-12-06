@@ -1,0 +1,17 @@
+node_modules
+.next
+.next-*
+out
+.env*
+!.env.example
+.next-dev-*.log
+.next-dev.pid
+*.log
+Flawless-FrontEnd/
+.frontend-prestige-brief/
+*.docx
+*.txt
+"Luxury Canvas Strategy Framework    --   Strategic Brand Architecture and Operational Framework for a Luxury Atelier Canvas Enterprise.md"
+*.broken
+assets/
+public copy/
