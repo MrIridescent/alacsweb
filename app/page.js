@@ -35,24 +35,28 @@ export default function Home() {
           <div className="hero-copy">
             <span className="hero-index">01 / THE ART WORLD, WITHOUT BORDERS</span>
             <h1>Art without<br /><em>boundaries.</em></h1>
-            <p>An independent visual arts agency connecting artists, ideas and audiences across original works, editions, exhibitions and cultural commissions.</p>
+            <p className="hero-lead">An independent visual arts agency connecting artists, ideas and audiences across original works, editions, exhibitions and cultural commissions.</p>
             <div className="hero-actions">
               <a className="button button-cream" href="https://www.artsyluxuria.store" target="_blank" rel="noopener noreferrer">VISIT OUR STORE <ArrowUpRight size={16} /></a>
               <Link className="quiet-link" href="/art">Explore the art world <ArrowUpRight size={15} /></Link>
             </div>
-            <div className="hero-store-note">
-              <span>OFFICIAL STORE</span>
-              <a href="https://www.artsyluxuria.store" target="_blank" rel="noopener noreferrer">artsyluxuria.store <ArrowUpRight size={13} /></a>
+            <div className="hero-proof">
+              <div><span className="micro-label">OFFICIAL STORE</span><a href="https://www.artsyluxuria.store" target="_blank" rel="noopener noreferrer">artsyluxuria.store <ArrowUpRight size={13} /></a></div>
+              <div><span className="micro-label">THE STUDIO</span><Link href="/contact">Commission &amp; collaborations <ArrowUpRight size={13} /></Link></div>
             </div>
           </div>
           <div className="hero-artwork">
             <div className="hero-art-image">
               <span className="hero-art-number">AL / 001</span>
               <Image src="/art/hero-art.webp" alt="Abstract painting in indigo, rust and ochre" fill priority sizes="(max-width: 900px) 80vw, 36vw" style={{ objectFit: 'cover' }} />
+              <div className="hero-art-overlay">
+                <span>SELECTED WORK</span>
+                <span>ARTSY LUXURIA</span>
+              </div>
             </div>
             <div className="artwork-meta">
-              <span>ARTSY LUXURIA ATELIER</span>
-              <span>SELECTED WORK / ARTSYLUXURIA.STORE</span>
+              <span>ORIGINAL VISUAL LANGUAGE</span>
+              <span>COLLECT / COMMISSION / PLACE</span>
             </div>
           </div>
           <a className="hero-seal" href="https://www.artsyluxuria.store" target="_blank" rel="noopener noreferrer" aria-label="Visit our store at artsyluxuria.store">VISIT<b>AL</b>STORE</a>
@@ -60,7 +64,7 @@ export default function Home() {
         <a className="scroll-cue" href="#introduction">Scroll to explore <span aria-hidden="true">↓</span></a>
         <div className="hero-edge">
           <span>CURATION / REPRESENTATION / COLLECTING / COMMISSIONS</span>
-          <span>ARTSYLUXURIA.STORE</span>
+          <span>ALACS.ART · ARTSYLUXURIA.STORE</span>
         </div>
       </section>
 
